@@ -47,22 +47,22 @@ function wheel(part, x, y, z, width, radius, color) {
   });
 }
 
-box(0,-69,1,-87,138,6,166,'#cdb55b');
+box(0,-69,1,-87,138,6,166,'#685381');
 box(0,-24,-10,55,48,11,19,'#8696a8');
 wheel(0,-12,-21,65,24,11,'#373940');
 for (const sign of [-1,1]) {
-  box(1,sign < 0 ? -68 : 32,-14,-33,36,23,38,'#ecb92d');
+  box(1,sign < 0 ? -68 : 32,-14,-33,36,23,38,'#ff63c9');
   const wheelX = sign < 0 ? -89 : 70;
   wheel(1,wheelX,-6,-17,19,31,'#26282c');
-  wheel(1,sign < 0 ? -90 : 89,-6,-17,1,17,'#d3ad56');
+  wheel(1,sign < 0 ? -90 : 89,-6,-17,1,17,'#a87beb');
 }
 box(2,-56,11,0,56,4,50,'#078b9e',unoTexture);
 box(2,-64,15,32,16,9,13,'#b9c6d1');
 box(2,-64,15,4,13,8,11,'#292d32');
-box(3,15,11,-38,38,4,27,'#be515c');
+box(3,15,11,-38,38,4,27,'#d847a7');
 box(3,29,15,-30,10,4,12,'#23252b');
 for (const x of [-29,7]) {
-  box(4,x,-10,-102,22,4,28,'#2875b3');
+  box(4,x,-10,-102,22,4,28,'#328fe0');
   box(4,x+4,-13,-101,5,5,8,'#28262a');
   box(4,x+13,-13,-101,5,5,8,'#28262a');
 }
@@ -171,7 +171,7 @@ function draw() {
     ctx.fillStyle = `rgba(0,0,0,${1 - face.light})`;
     ctx.fill(face.path);
     if (pitch > 0) drawTexture(face.texture,face.points);
-    ctx.strokeStyle = face.part === selected ? '#fff0a3' : '#19222e52';
+    ctx.strokeStyle = face.part === selected ? '#65ffee' : '#978ab46e';
     ctx.lineWidth = face.part === selected ? 1.6 : .55;
     ctx.stroke(face.path);
   }
